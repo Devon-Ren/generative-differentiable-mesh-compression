@@ -1,0 +1,29 @@
+{
+ "interp_centre": {
+  "est": 23.51439893017973,
+  "est_band": 20.59322522622596,
+  "est_smooth": 24.046650719048426,
+  "oracle_additive": 32.30803347171745,
+  "oracle_visible": 33.62445097994343,
+  "nearest": 19.541687354091287
+ },
+ "extrap_half": {
+  "est": 22.857021940885392,
+  "est_band": 20.10804119028302,
+  "est_smooth": 23.45647077685399,
+  "oracle_additive": 30.298572341940154,
+  "oracle_visible": 31.6033336393558,
+  "nearest": 19.60109216149639
+ },
+ "extrap_full": {
+  "est": 21.570190518837062,
+  "est_band": 18.375752746960345,
+  "est_smooth": 22.27321676987421,
+  "oracle_additive": 28.80410112240396,
+  "oracle_visible": 29.753601732236326,
+  "nearest": 17.93785446754464
+ },
+ "layers_active_mean": 0.02048339881002903,
+ "time_s": 180.4808132648468,
+ "disp_abs_err_median_px_per_m": 112.30550384521484
+}

@@ -8,3 +8,4 @@ memory-medium/f3v4/
 memory-medium/f3v5/
 memory-medium/f3v6/
 memory-medium/f3v7/
+memory-medium/**/__pycache__/
